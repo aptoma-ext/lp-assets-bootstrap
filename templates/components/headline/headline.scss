@@ -2,6 +2,7 @@
 
 @mixin component {
 	.alf-component.headline {
+		--alf-text-wrap-ignore: 1;
 		@include tools.margin;
 		@include tools.text-properties(h1);
 		@include tools.text-auto-size;
